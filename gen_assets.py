@@ -113,7 +113,7 @@ def build_led_panel(origin_x: float, origin_y: float, dark: bool) -> str:
 
 
 def render_hero(dark: bool) -> str:
-    W, H = 900, 276
+    W, H = 900, 236
     bg = "#0A0B0E" if dark else "#F7F8FA"
     border = "#1F232D" if dark else "#DFE3EC"
     dot_bg = "#161922" if dark else "#E1E5EE"
@@ -128,7 +128,7 @@ def render_hero(dark: bool) -> str:
     rail_txt = "#8E96A8" if dark else "#596173"
     corner_col = "#363C4D" if dark else "#B8C0D0"
 
-    led_panel = build_led_panel(origin_x=586, origin_y=78, dark=dark)
+    led_panel = build_led_panel(origin_x=586, origin_y=56, dark=dark)
 
     # Dynamic Island notch centered at top
     notch_w = 340
@@ -200,7 +200,7 @@ def render_hero(dark: bool) -> str:
     </g>
 
     <!-- Left Editorial Typography Column (zero muddy glow, ultra-crisp) -->
-    <g transform="translate(42, 62)">
+    <g transform="translate(42, 52)">
       <!-- Tracking Tag -->
       <rect x="0" y="0" width="258" height="24" rx="5" fill="{kicker_bg}" stroke="{kicker_border}" stroke-width="1"/>
       <circle cx="13" cy="12" r="3" fill="#E54837"/>
@@ -210,26 +210,25 @@ def render_hero(dark: bool) -> str:
       <text x="0" y="76" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="44" font-weight="700" letter-spacing="2" fill="{title_col}">光郡</text>
       <text x="112" y="75" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="400" font-size="31" letter-spacing="1" fill="{en_title_col}">Guangjun</text>
 
-      <!-- Crisp Bilingual Positioning -->
-      <text x="0" y="110" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15.5" font-weight="500" fill="{sub_col}">广告导演 × AI 视频工具创作者 · 把拍片工作流做成开源产品</text>
-      <text x="0" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.8" fill="{muted_col}">Building AI video workflows, Remotion motion systems &amp; native agent tools.</text>
+      <!-- Single Crisp Chinese Positioning Line -->
+      <text x="0" y="109" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15.5" font-weight="500" fill="{sub_col}">用 AI 重做视频工作流的广告导演 · 把拍片流程做成开源工具</text>
 
-      <!-- Bottom Workflow Pipeline Rail (cleanly separated connectors, zero line-over-text) -->
-      <g transform="translate(0, 166)">
+      <!-- Bottom Workflow Pipeline Rail (clean Chinese steps, zero clutter) -->
+      <g transform="translate(0, 145)">
         <circle cx="6" cy="0" r="3.8" fill="#D97757"/>
-        <text x="16" y="3.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="{rail_txt}">01 PRE-PRO</text>
-        <line x1="94" y1="0" x2="122" y2="0" stroke="{rail_line}" stroke-width="1.2" stroke-dasharray="2.5 3.5"/>
+        <text x="16" y="4" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="{rail_txt}">01 策划分镜</text>
+        <line x1="94" y1="0" x2="118" y2="0" stroke="{rail_line}" stroke-width="1.2" stroke-dasharray="2.5 3.5"/>
 
-        <circle cx="132" cy="0" r="3.8" fill="#6482FF"/>
-        <text x="142" y="3.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="{rail_txt}">02 MOTION &amp; B-ROLL</text>
-        <line x1="274" y1="0" x2="300" y2="0" stroke="{rail_line}" stroke-width="1.2" stroke-dasharray="2.5 3.5"/>
+        <circle cx="128" cy="0" r="3.8" fill="#6482FF"/>
+        <text x="138" y="4" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="{rail_txt}">02 动效素材</text>
+        <line x1="216" y1="0" x2="240" y2="0" stroke="{rail_line}" stroke-width="1.2" stroke-dasharray="2.5 3.5"/>
 
-        <circle cx="310" cy="0" r="3.8" fill="#3B82F6"/>
-        <text x="320" y="3.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="{rail_txt}">03 REVIEW</text>
-        <line x1="390" y1="0" x2="414" y2="0" stroke="{rail_line}" stroke-width="1.2" stroke-dasharray="2.5 3.5"/>
+        <circle cx="250" cy="0" r="3.8" fill="#3B82F6"/>
+        <text x="260" y="4" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="{rail_txt}">03 审片剪辑</text>
+        <line x1="338" y1="0" x2="362" y2="0" stroke="{rail_line}" stroke-width="1.2" stroke-dasharray="2.5 3.5"/>
 
-        <circle cx="424" cy="0" r="3.8" fill="#00C48C"/>
-        <text x="434" y="3.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="{rail_txt}">04 AGENT HUD</text>
+        <circle cx="372" cy="0" r="3.8" fill="#00C48C"/>
+        <text x="382" y="4" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="{rail_txt}">04 灵动岛 Agent</text>
       </g>
     </g>
 
